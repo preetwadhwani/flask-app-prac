@@ -3,15 +3,21 @@
 	<head>
 	      <title>TODO Page</title>
 	</head>
+	<style>
+                h4 {
+                        color: red
+                }
+        </style>
 	<body>
 		<h2> Enter Item Details </h2>
 		<form action="/submittodoitem" method="POST">
 			<label> Name:</label>
-			<input type="text" name="name" value="{{name}}" required >
+			<input type="text" name="name" value="{{name}}">
 			<br><br>
 			<label>Description</label>
-			<input type="text" name="description" value="{{description}}" required >
+			<input type="text" name="description" value="{{description}}">
 			<br><br>
+			<h4>{{error}}</h4>
 			<button type="submit">Submit</button>
 		</form>
 	</body>

@@ -25,7 +25,7 @@ def submit():
     try:
         name = request.form.get("name","").strip()
         description = request.form.get("description","").strip()
-
+        print(name,description)
         if not name and not description:
             raise ValueError("All Fields are required")
         form_data = dict(request.form)
@@ -34,6 +34,7 @@ def submit():
         return render_template('success.html')
     except Exception as e:
         error = str(e)
+        print(error)
   return render_template("index.html", error=error)
    
 if __name__ == "__main__":
