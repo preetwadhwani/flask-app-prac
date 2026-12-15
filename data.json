@@ -8,6 +8,11 @@
          "name" : "Rahul",
           "age" : 29,
           "city": "Jaipur"
-        }
+        },
+	{
+	 "name":"Lakshya",
+	 "age": "19",
+	 "city": "Dehradun"
+	}
 
 ]
